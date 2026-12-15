@@ -4,10 +4,12 @@
 
 按胸外科模板制作可编辑的中文创伤中心病例汇报 PPT，仓库附空白模板。
 
-## 安装到 Codex
+## 安装
+
+运行命令后，按提示选择要安装到的智能体。技能所需的配套工具见下方说明。
 
 ```bash
-git clone https://github.com/Linastro/linastro-ppt-master-trama.skill.git "$HOME/.agents/skills/linastro-ppt-master-trama"
+npx skills add https://github.com/Linastro/linastro-ppt-master-trama.skill --skill linastro-ppt-master-trama
 ```
 
 ## 使用技能

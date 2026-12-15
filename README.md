@@ -2,7 +2,7 @@
 
 **English** | [简体中文](README.zh-CN.md)
 
-Creates editable Chinese PowerPoint case presentations for the thoracic surgery trauma workflow at Peking University Third Hospital. The repository includes a blank presentation template.
+Creates editable Chinese PowerPoint case presentations for the thoracic surgery trauma workflow. The repository includes a blank presentation template.
 
 ## Install in Codex
 

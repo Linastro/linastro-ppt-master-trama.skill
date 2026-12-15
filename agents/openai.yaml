@@ -1,0 +1,4 @@
+interface:
+  display_name: "Linastro-创伤中心月度病例汇报"
+  short_description: "根据病历记事本与影像素材生成胸外科创伤中心月度病例汇报PPT"
+  default_prompt: "使用 $linastro-ppt-master-trama，根据本月病例记事本和影像图片制作胸外科创伤中心汇报PPT。"
